@@ -1,16 +1,16 @@
-# React + Vite
+# Brew & Bite Café — Direct Ordering & Reservations
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive café and restaurant storefront designed for commission-free, direct-to-WhatsApp ordering and seamless table reservations.
 
-Currently, two official plugins are available:
+## Key Features
+- **Interactive Menu Discovery:** Category tabs, search, quick filters (Hot Sellers, Under PKR 700, Saved), and sorting.
+- **3D Flip Item Details:** Full-page item view displaying ingredients, step-by-step preparation, origin/sourcing notes, portion/size variants, and add-on extras.
+- **About & Sourcing Page:** Editorial storytelling highlighting supplier transparency and daily kitchen standards.
+- **Hospitality-Grade Table Reservations:** Dedicated full-page booking flow with guest-count stepper, seating zone selection, date/time slots, live summary, and WhatsApp confirmation.
+- **Smart Cart & Persistence:** `localStorage` persistence for cart, favorites, and recent orders (with one-tap repeat ordering), cart upsells, promo codes (`SAVE10`), dynamic delivery thresholds, and payment method selection.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+- React + Vite
+- Tailwind CSS
+- Framer Motion
+- Lucide React
